@@ -50,6 +50,6 @@ El JAR se genera en `build/libs/`.
 
 ## Licencia y recursos gráficos
 
-El código fuente y la documentación de este repositorio se distribuyen bajo la licencia MIT; consulta [LICENSE](LICENSE). Las imágenes del HUD en `src/main/resources/Common/UI/Custom/` son recursos necesarios para el mod, pero su autoría y permiso de redistribución no están documentados todavía y no se consideran cubiertos por MIT. Confirma su origen y licencia antes de redistribuirlos en plataformas de mods.
+El código fuente y la documentación de este repositorio se distribuyen bajo la licencia MIT; consulta [LICENSE](LICENSE). El mantenedor confirma que los gráficos del HUD incluidos en `src/main/resources/Common/UI/Custom/` se generaron con IA mediante una herramienta de OpenAI, a partir de indicaciones visuales de este proyecto, y autoriza su redistribución únicamente como parte del código o de versiones compiladas de EscudoArmadura. Los gráficos no están cubiertos por MIT ni se concede permiso para reutilizarlos por separado en otros proyectos. No deben presentarse como ilustraciones dibujadas manualmente ni como contenido oficial de Hytale.
 
 El archivo local `asset/EscudoArmadura_HUD_Assets.zip` es un paquete prototipo independiente: su propio README lo describe como gráficos de prueba, y el código/UI actuales no hacen referencia a sus archivos. Por eso se excluye del repositorio y del JAR de publicación.
