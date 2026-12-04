@@ -1,161 +1,55 @@
-# Hytale Plugin Template
+# Escudo de Armadura
 
-A ready-to-use starting point for creating Hytale server plugins with Java, _or Kotlin_. If you've
-been using the Asset Editor and want to start writing server-side logic — custom commands, event
-handling, gameplay systems — this is the simplest place to begin.
+**English summary:** Adds a regenerating shield based on equipped armor, absorbs damage before health, and displays the shield level in a custom HUD.
 
-This template uses the [Hytale Gradle Plugin](https://github.com/AzureDoom/Hytale-Gradle-Plugin),
-a Gradle plugin maintained by AzureDoom for Hytale mod/plugin development. It handles the repetitive
-project setup work for you, including manifest generation, validation, local server runs, IDE source
-setup, and optional hosted Hytale Javadoc injection.
+Mod de servidor para Hytale que añade un escudo regenerativo calculado a partir de las piezas de armadura equipadas. El escudo absorbe daño antes que la salud, se regenera después de un tiempo configurable y muestra su nivel en un HUD.
 
-## How to start
+## Funciones
 
-1. Copy the template by downloading it or using the **Use this template** button.
-2. [Configure or install the Java SDK](https://hytalemodding.dev/en/docs/guides/plugin/setting-up-env)
-   to use Java 25. JetBrains Runtime is recommended for the best hot-reload/debugging experience.
-3. Open the project in your favorite IDE. We recommend
-   [IntelliJ IDEA](https://www.jetbrains.com/idea/download).
-4. Update the project values in `gradle.properties`:
-    - `rootProject.name` in `settings.gradle.kts`
-    - `group`
-    - `manifest_group`
-    - `mod_name`
-    - `mod_id`
-    - `main_class`
-    - `mod_author`
-    - `mod_description`
-    - `mod_url`
-5. Optionally run `./gradlew` if your IDE does not automatically sync the project.
-6. Prepare the Hytale development environment:
+- Calcula el escudo según los identificadores y niveles de las piezas de armadura.
+- Limita el escudo máximo a una fracción configurable de la salud máxima.
+- Absorbe daño antes de que llegue a la salud y regenera el escudo tras una demora.
+- Muestra el nivel del escudo en un HUD personalizado.
+- Permite ajustar valores en `configuracion_escudo.json`.
 
-   ```bash
-   ./gradlew setupHytaleDev
-   ```
+## Compatibilidad
 
-7. Run the local development server:
+El manifiesto declara compatibilidad con Hytale `>=0.7.7 <0.8.0`. El proyecto se configura con la versión de servidor `0.7.7`; no se afirma compatibilidad con otras versiones.
 
-   ```bash
-   ./gradlew runServer
-   ```
+## Instalación
 
-> On Windows, use `./gradlew.bat` or `gradlew.bat` instead of `./gradlew`. The Gradle wrapper is
-> included so you do not need to install Gradle separately; only Java is required.
+1. Descarga el JAR desde la sección [Releases](https://github.com/jimmyyonatanjimenezsantillan-spec/EscudoArmadura/releases).
+2. Instálalo en la carpeta de mods del servidor Hytale según las instrucciones del servidor.
+3. Inicia el servidor y ajusta `configuracion_escudo.json` si quieres cambiar el balance.
 
-When the server starts, the output may prompt you to authorize your Hytale server. After that, you
-can begin developing your plugin while the server handles local development runs.
+## Configuración
 
-From here, the [HytaleModding guides](https://hytalemodding.dev/en/docs/guides/plugin/build-and-test)
-cover more details.
+El archivo `configuracion_escudo.json` permite editar:
 
-## Hytale Gradle Plugin
+- `EscudoPorArmadura`: escudo por ID de objeto de armadura.
+- `DemoraRegeneracionSegundos`: segundos que espera la regeneración tras recibir daño.
+- `RegeneracionPorSegundo`: cantidad de escudo que regenera cada segundo.
+- `UsarNivelComoRespaldo`: usa el nivel del objeto si no hay un valor específico configurado.
+- `FraccionMaximaDeVida`: fracción máxima de la salud del jugador que puede alcanzar el escudo.
 
-This template is built around AzureDoom's `com.azuredoom.hytale-tools` Gradle plugin.
+## Compilar
 
-The plugin is configured in `build.gradle.kts`:
+Requiere Java 25. En Windows:
 
-```kotlin
-plugins {
-    idea
-    java
-    id("com.azuredoom.hytale-tools") version "1.+"
-}
+```powershell
+.\gradlew.bat build
 ```
 
-The AzureDoom Maven repository is configured in `settings.gradle.kts`:
-
-```kotlin
-pluginManagement {
-    repositories {
-        gradlePluginPortal()
-        mavenCentral()
-        maven {
-            name = "AzureDoom Maven"
-            url = uri("https://maven.azuredoom.com/mods")
-        }
-    }
-}
-```
-
-Most plugin-specific settings are controlled from `gradle.properties` and passed into the
-`hytaleTools` block in `build.gradle.kts`. This keeps common project metadata in one easy-to-edit
-place.
-
-For full plugin documentation, configuration options, tasks, and multi-project setup, visit the
-[Hytale Gradle Plugin repository](https://github.com/AzureDoom/Hytale-Gradle-Plugin).
-
-## Useful commands
+En macOS o Linux:
 
 ```bash
-# Sync/setup the local Hytale development environment
-./gradlew setupHytaleDev
-
-# Run the local Hytale server
-./gradlew runServer
-
-# Run the server with debugging and hot swap enabled
-./gradlew runServer -Ddebug=true -Dhotswap=true
-
-# Check your JVM and hot swap setup
-./gradlew hytaleJvmDoctor
-
-# Build the plugin
 ./gradlew build
-
-# Refresh dependencies if something fails to resolve
-./gradlew build --refresh-dependencies
 ```
 
-## Project structure
+El JAR se genera en `build/libs/`.
 
-```text
-src/main/java/        Plugin source code
-src/main/resources/   Plugin resources, including manifest.json
-gradle.properties     Main template configuration
-build.gradle.kts      Gradle build and Hytale Gradle Plugin configuration
-settings.gradle.kts   Plugin repositories and project name
-```
+## Licencia y recursos gráficos
 
-## Manifest configuration
+El código fuente y la documentación de este repositorio se distribuyen bajo la licencia MIT; consulta [LICENSE](LICENSE). Las imágenes del HUD en `src/main/resources/Common/UI/Custom/` son recursos necesarios para el mod, pero su autoría y permiso de redistribución no están documentados todavía y no se consideran cubiertos por MIT. Confirma su origen y licencia antes de redistribuirlos en plataformas de mods.
 
-The generated `manifest.json` is driven by the values in `gradle.properties`, including:
-
-- `manifest_group`
-- `mod_id`
-- `version`
-- `mod_description`
-- `mod_author`
-- `mod_url`
-- `main_class`
-- `manifest_dependencies`
-- `manifest_opt_dependencies`
-- `manifestServerVersion`
-
-After changing these values, run:
-
-```bash
-./gradlew updatePluginManifest
-```
-
-## Troubleshooting
-
-- **Gradle sync fails in IntelliJ** — Check that Java 25 is installed and configured under
-  **File → Project Structure → SDKs**.
-- **The Hytale Gradle Plugin does not resolve** — Make sure `settings.gradle.kts` includes the
-  AzureDoom Maven repository at `https://maven.azuredoom.com/mods`.
-- **Build fails with missing dependencies** — Run `./gradlew build --refresh-dependencies` and make
-  sure you have internet access.
-- **Permission denied on `./gradlew`** — Run `chmod +x gradlew` on macOS/Linux.
-- **Hot reload or enhanced class redefinition does not work** — Use JetBrains Runtime and try
-  `./gradlew hytaleJvmDoctor` to verify your JVM setup.
-
-## Resources
-
-- [Hytale Gradle Plugin](https://github.com/AzureDoom/Hytale-Gradle-Plugin)
-- [Hytale Modding Guides](https://hytalemodding.dev)
-- [Hytale Modding Discord](https://discord.gg/hytalemodding)
-
-## License
-
-Add your own license after copying the template. We recommend MIT, BSD, or Apache to keep the
-modding community open.
+El archivo local `asset/EscudoArmadura_HUD_Assets.zip` es un paquete prototipo independiente: su propio README lo describe como gráficos de prueba, y el código/UI actuales no hacen referencia a sus archivos. Por eso se excluye del repositorio y del JAR de publicación.

@@ -1,0 +1,12 @@
+{
+  "EscudoPorArmadura": {
+    "Armor_Adamantite_Chest": 75.0,
+    "Armor_Cobalt_Head": 35.0,
+    "Armor_Iron_Legs": 20.0,
+    "Armor_Cloth_Wool_Hands": 10.0
+  },
+  "DemoraRegeneracionSegundos": 5.0,
+  "RegeneracionPorSegundo": 10.0,
+  "UsarNivelComoRespaldo": true,
+  "FraccionMaximaDeVida": 0.30000001192092896
+}

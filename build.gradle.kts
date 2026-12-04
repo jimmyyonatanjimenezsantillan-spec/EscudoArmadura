@@ -10,6 +10,10 @@ tasks.withType<Javadoc>().configureEach {
     (options as org.gradle.external.javadoc.StandardJavadocDocletOptions).addStringOption("Xdoclint:-missing", "-quiet")
 }
 
+tasks.processResources {
+    exclude("configuracion_escudo.json.bak")
+}
+
 group = project.property("group").toString()
 
 java {

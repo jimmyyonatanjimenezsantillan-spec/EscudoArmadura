@@ -10,3 +10,7 @@ run/
 .project
 .settings/
 .vscode
+# Local-only prototype bundle; current runtime assets are under src/main/resources.
+asset/EscudoArmadura_HUD_Assets.zip
+# Duplicate backup of the shipped default configuration.
+src/main/resources/configuracion_escudo.json.bak

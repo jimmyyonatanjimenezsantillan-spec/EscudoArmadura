@@ -1,0 +1,210 @@
+Group {
+  Anchor: (Bottom: 122, Left: 0, Right: 0, Height: 53);
+  LayoutMode: Center;
+
+  Group #F00 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f00.png";
+    Visible: true;
+  }
+  Group #F01 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f01.png";
+    Visible: false;
+  }
+  Group #F02 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f02.png";
+    Visible: false;
+  }
+  Group #F03 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f03.png";
+    Visible: false;
+  }
+  Group #F04 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f04.png";
+    Visible: false;
+  }
+  Group #F05 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f05.png";
+    Visible: false;
+  }
+  Group #F06 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f06.png";
+    Visible: false;
+  }
+  Group #F07 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f07.png";
+    Visible: false;
+  }
+  Group #F08 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f08.png";
+    Visible: false;
+  }
+  Group #F09 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f09.png";
+    Visible: false;
+  }
+  Group #F10 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f10.png";
+    Visible: false;
+  }
+  Group #F11 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f11.png";
+    Visible: false;
+  }
+  Group #F12 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f12.png";
+    Visible: false;
+  }
+  Group #F13 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f13.png";
+    Visible: false;
+  }
+  Group #F14 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f14.png";
+    Visible: false;
+  }
+  Group #F15 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f15.png";
+    Visible: false;
+  }
+  Group #F16 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f16.png";
+    Visible: false;
+  }
+  Group #F17 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f17.png";
+    Visible: false;
+  }
+  Group #F18 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f18.png";
+    Visible: false;
+  }
+  Group #F19 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f19.png";
+    Visible: false;
+  }
+  Group #F20 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f20.png";
+    Visible: false;
+  }
+  Group #F21 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f21.png";
+    Visible: false;
+  }
+  Group #F22 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f22.png";
+    Visible: false;
+  }
+  Group #F23 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f23.png";
+    Visible: false;
+  }
+  Group #F24 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f24.png";
+    Visible: false;
+  }
+  Group #F25 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f25.png";
+    Visible: false;
+  }
+  Group #F26 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f26.png";
+    Visible: false;
+  }
+  Group #F27 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f27.png";
+    Visible: false;
+  }
+  Group #F28 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f28.png";
+    Visible: false;
+  }
+  Group #F29 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f29.png";
+    Visible: false;
+  }
+  Group #F30 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f30.png";
+    Visible: false;
+  }
+  Group #F31 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f31.png";
+    Visible: false;
+  }
+  Group #F32 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f32.png";
+    Visible: false;
+  }
+  Group #F33 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f33.png";
+    Visible: false;
+  }
+  Group #F34 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f34.png";
+    Visible: false;
+  }
+  Group #F35 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f35.png";
+    Visible: false;
+  }
+  Group #F36 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f36.png";
+    Visible: false;
+  }
+  Group #F37 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f37.png";
+    Visible: false;
+  }
+  Group #F38 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f38.png";
+    Visible: false;
+  }
+  Group #F39 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f39.png";
+    Visible: false;
+  }
+  Group #F40 {
+    Anchor: (Width: 34, Height: 53);
+    Background: "escudo_f40.png";
+    Visible: false;
+  }
+}
